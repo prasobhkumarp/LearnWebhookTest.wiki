@@ -3,4 +3,4 @@ HI All
 
 This is to learn about how to create a webhook and make a Azure Function respond to this!!!!
 
-Adding this line should send a WEBHOOK NOTIFICATION.
+WEBHOOK NOTIFICATION is available now in my Azure Function.
